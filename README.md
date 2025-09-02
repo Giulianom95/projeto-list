@@ -184,7 +184,7 @@ DELETE http://localhost:8082/tarefa/1
 
 ## ��‍💻 Desenvolvedor
 
-**Giuli** - Desenvolvedor Java
+**Giuliano mario** - Desenvolvedor Java
 
 ## 📄 Licença
 
